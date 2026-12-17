@@ -1,0 +1,201 @@
+reference,student,type,subject,description,manual_category,department,status,created
+CMP-2026-0001,01-123456-001,Complaint,Wifi disconnects during lectures,Wifi disconnects during lectures in block A during week 1.,Internet,Engineering,Submitted,2026-08-29T15:48:52
+CMP-2026-0002,01-123456-002,Complaint,Library books are overdue despite return,Library books are overdue despite return in block B during week 1.,Library,Business,Under Review,2026-08-30T03:48:52
+CMP-2026-0003,01-123456-003,Complaint,Morning bus misses the last stop,Morning bus misses the last stop in block C during week 1.,Transport,Student Affairs,In Progress,2026-08-30T15:48:52
+CMP-2026-0004,01-123456-004,Complaint,Lecture slides arrive after class,Lecture slides arrive after class in block D during week 1.,Teaching,Administration,Resolved,2026-08-31T03:48:52
+CMP-2026-0005,01-123456-005,Complaint,Exam marks differ from the answer sheet,Exam marks differ from the answer sheet in block E during week 1.,Exams,Computing,Rejected,2026-08-31T15:48:52
+CMP-2026-0006,01-123456-006,Suggestion,Registration portal rejects my course,Registration portal rejects my course in block A during week 1.,Registration,Engineering,Submitted,2026-09-01T03:48:52
+CMP-2026-0007,01-123456-007,Suggestion,Timetable clash between two lectures,Timetable clash between two lectures in block B during week 1.,Timetable,Business,Under Review,2026-09-01T15:48:52
+CMP-2026-0008,01-123456-008,Suggestion,Lab equipment fails during practicals,Lab equipment fails during practicals in block C during week 1.,Laboratories,Student Affairs,In Progress,2026-09-02T03:48:52
+CMP-2026-0009,01-123456-009,Suggestion,Lights flicker in the study room,Lights flicker in the study room in block D during week 1.,Facilities,Administration,Resolved,2026-09-02T15:48:52
+CMP-2026-0010,01-123456-010,Suggestion,Wireless access keeps dropping,Wireless access keeps dropping in block E during week 1.,Internet,Computing,Rejected,2026-09-03T03:48:52
+CMP-2026-0011,01-123456-001,General feedback,Borrowing desk closes early,Borrowing desk closes early in block A during week 1.,Library,Engineering,Submitted,2026-09-03T15:48:52
+CMP-2026-0012,01-123456-002,General feedback,Shuttle timetable needs revision,Shuttle timetable needs revision in block B during week 1.,Transport,Business,Under Review,2026-09-04T03:48:52
+CMP-2026-0013,01-123456-003,General feedback,Instructor feedback helped our group,Instructor feedback helped our group in block C during week 1.,Teaching,Student Affairs,In Progress,2026-09-04T15:48:52
+CMP-2026-0014,01-123456-004,General feedback,Grading breakdown is missing,Grading breakdown is missing in block D during week 1.,Exams,Administration,Resolved,2026-09-05T03:48:52
+CMP-2026-0015,01-123456-005,General feedback,Enrollment confirmation arrived late,Enrollment confirmation arrived late in block E during week 2.,Registration,Computing,Rejected,2026-09-05T15:48:52
+CMP-2026-0016,01-123456-006,Complaint,Schedule changes reach students late,Schedule changes reach students late in block A during week 2.,Timetable,Engineering,Submitted,2026-09-06T03:48:52
+CMP-2026-0017,01-123456-007,Complaint,Computer screens flicker during class,Computer screens flicker during class in block B during week 2.,Laboratories,Business,Under Review,2026-09-06T15:48:52
+CMP-2026-0018,01-123456-008,Complaint,Drinking water dispenser needs repair,Drinking water dispenser needs repair in block C during week 2.,Facilities,Student Affairs,In Progress,2026-09-07T03:48:52
+CMP-2026-0019,01-123456-009,Complaint,Wifi disconnects during lectures,Wifi disconnects during lectures in block D during week 2.,Internet,Administration,Resolved,2026-09-07T15:48:52
+CMP-2026-0020,01-123456-010,Complaint,Library books are overdue despite return,Library books are overdue despite return in block E during week 2.,Library,Computing,Rejected,2026-09-08T03:48:52
+CMP-2026-0021,01-123456-001,Suggestion,Morning bus misses the last stop,Morning bus misses the last stop in block A during week 2.,Transport,Engineering,Submitted,2026-09-08T15:48:52
+CMP-2026-0022,01-123456-002,Suggestion,Lecture slides arrive after class,Lecture slides arrive after class in block B during week 2.,Teaching,Business,Under Review,2026-09-09T03:48:52
+CMP-2026-0023,01-123456-003,Suggestion,Exam marks differ from the answer sheet,Exam marks differ from the answer sheet in block C during week 2.,Exams,Student Affairs,In Progress,2026-09-09T15:48:52
+CMP-2026-0024,01-123456-004,Suggestion,Registration portal rejects my course,Registration portal rejects my course in block D during week 2.,Registration,Administration,Resolved,2026-09-10T03:48:52
+CMP-2026-0025,01-123456-005,Suggestion,Timetable clash between two lectures,Timetable clash between two lectures in block E during week 2.,Timetable,Computing,Rejected,2026-09-10T15:48:52
+CMP-2026-0026,01-123456-006,General feedback,Lab equipment fails during practicals,Lab equipment fails during practicals in block A during week 2.,Laboratories,Engineering,Submitted,2026-09-11T03:48:52
+CMP-2026-0027,01-123456-007,General feedback,Lights flicker in the study room,Lights flicker in the study room in block B during week 2.,Facilities,Business,Under Review,2026-09-11T15:48:52
+CMP-2026-0028,01-123456-008,General feedback,Wireless access keeps dropping,Wireless access keeps dropping in block C during week 2.,Internet,Student Affairs,In Progress,2026-09-12T03:48:52
+CMP-2026-0029,01-123456-009,General feedback,Borrowing desk closes early,Borrowing desk closes early in block D during week 3.,Library,Administration,Resolved,2026-09-12T15:48:52
+CMP-2026-0030,01-123456-010,General feedback,Shuttle timetable needs revision,Shuttle timetable needs revision in block E during week 3.,Transport,Computing,Rejected,2026-09-13T03:48:52
+CMP-2026-0031,01-123456-001,Complaint,Instructor feedback helped our group,Instructor feedback helped our group in block A during week 3.,Teaching,Engineering,Submitted,2026-09-13T15:48:52
+CMP-2026-0032,01-123456-002,Complaint,Grading breakdown is missing,Grading breakdown is missing in block B during week 3.,Exams,Business,Under Review,2026-09-14T03:48:52
+CMP-2026-0033,01-123456-003,Complaint,Enrollment confirmation arrived late,Enrollment confirmation arrived late in block C during week 3.,Registration,Student Affairs,In Progress,2026-09-14T15:48:52
+CMP-2026-0034,01-123456-004,Complaint,Schedule changes reach students late,Schedule changes reach students late in block D during week 3.,Timetable,Administration,Resolved,2026-09-15T03:48:52
+CMP-2026-0035,01-123456-005,Complaint,Computer screens flicker during class,Computer screens flicker during class in block E during week 3.,Laboratories,Computing,Rejected,2026-09-15T15:48:52
+CMP-2026-0036,01-123456-006,Suggestion,Drinking water dispenser needs repair,Drinking water dispenser needs repair in block A during week 3.,Facilities,Engineering,Submitted,2026-09-16T03:48:52
+CMP-2026-0037,01-123456-007,Suggestion,Wifi disconnects during lectures,Wifi disconnects during lectures in block B during week 3.,Internet,Business,Under Review,2026-09-16T15:48:52
+CMP-2026-0038,01-123456-008,Suggestion,Library books are overdue despite return,Library books are overdue despite return in block C during week 3.,Library,Student Affairs,In Progress,2026-09-17T03:48:52
+CMP-2026-0039,01-123456-009,Suggestion,Morning bus misses the last stop,Morning bus misses the last stop in block D during week 3.,Transport,Administration,Resolved,2026-09-17T15:48:52
+CMP-2026-0040,01-123456-010,Suggestion,Lecture slides arrive after class,Lecture slides arrive after class in block E during week 3.,Teaching,Computing,Rejected,2026-09-18T03:48:52
+CMP-2026-0041,01-123456-001,General feedback,Exam marks differ from the answer sheet,Exam marks differ from the answer sheet in block A during week 3.,Exams,Engineering,Submitted,2026-09-18T15:48:52
+CMP-2026-0042,01-123456-002,General feedback,Registration portal rejects my course,Registration portal rejects my course in block B during week 3.,Registration,Business,Under Review,2026-09-19T03:48:52
+CMP-2026-0043,01-123456-003,General feedback,Timetable clash between two lectures,Timetable clash between two lectures in block C during week 4.,Timetable,Student Affairs,In Progress,2026-09-19T15:48:52
+CMP-2026-0044,01-123456-004,General feedback,Lab equipment fails during practicals,Lab equipment fails during practicals in block D during week 4.,Laboratories,Administration,Resolved,2026-09-20T03:48:52
+CMP-2026-0045,01-123456-005,General feedback,Lights flicker in the study room,Lights flicker in the study room in block E during week 4.,Facilities,Computing,Rejected,2026-09-20T15:48:52
+CMP-2026-0046,01-123456-006,Complaint,Wireless access keeps dropping,Wireless access keeps dropping in block A during week 4.,Internet,Engineering,Submitted,2026-09-21T03:48:52
+CMP-2026-0047,01-123456-007,Complaint,Borrowing desk closes early,Borrowing desk closes early in block B during week 4.,Library,Business,Under Review,2026-09-21T15:48:52
+CMP-2026-0048,01-123456-008,Complaint,Shuttle timetable needs revision,Shuttle timetable needs revision in block C during week 4.,Transport,Student Affairs,In Progress,2026-09-22T03:48:52
+CMP-2026-0049,01-123456-009,Complaint,Instructor feedback helped our group,Instructor feedback helped our group in block D during week 4.,Teaching,Administration,Resolved,2026-09-22T15:48:52
+CMP-2026-0050,01-123456-010,Complaint,Grading breakdown is missing,Grading breakdown is missing in block E during week 4.,Exams,Computing,Rejected,2026-09-23T03:48:52
+CMP-2026-0051,01-123456-001,Suggestion,Enrollment confirmation arrived late,Enrollment confirmation arrived late in block A during week 4.,Registration,Engineering,Submitted,2026-09-23T15:48:52
+CMP-2026-0052,01-123456-002,Suggestion,Schedule changes reach students late,Schedule changes reach students late in block B during week 4.,Timetable,Business,Under Review,2026-09-24T03:48:52
+CMP-2026-0053,01-123456-003,Suggestion,Computer screens flicker during class,Computer screens flicker during class in block C during week 4.,Laboratories,Student Affairs,In Progress,2026-09-24T15:48:52
+CMP-2026-0054,01-123456-004,Suggestion,Drinking water dispenser needs repair,Drinking water dispenser needs repair in block D during week 4.,Facilities,Administration,Resolved,2026-09-25T03:48:52
+CMP-2026-0055,01-123456-005,Suggestion,Wifi disconnects during lectures,Wifi disconnects during lectures in block E during week 4.,Internet,Computing,Rejected,2026-09-25T15:48:52
+CMP-2026-0056,01-123456-006,General feedback,Library books are overdue despite return,Library books are overdue despite return in block A during week 4.,Library,Engineering,Submitted,2026-09-26T03:48:52
+CMP-2026-0057,01-123456-007,General feedback,Morning bus misses the last stop,Morning bus misses the last stop in block B during week 5.,Transport,Business,Under Review,2026-09-26T15:48:52
+CMP-2026-0058,01-123456-008,General feedback,Lecture slides arrive after class,Lecture slides arrive after class in block C during week 5.,Teaching,Student Affairs,In Progress,2026-09-27T03:48:52
+CMP-2026-0059,01-123456-009,General feedback,Exam marks differ from the answer sheet,Exam marks differ from the answer sheet in block D during week 5.,Exams,Administration,Resolved,2026-09-27T15:48:52
+CMP-2026-0060,01-123456-010,General feedback,Registration portal rejects my course,Registration portal rejects my course in block E during week 5.,Registration,Computing,Rejected,2026-09-28T03:48:52
+CMP-2026-0061,01-123456-001,Complaint,Timetable clash between two lectures,Timetable clash between two lectures in block A during week 5.,Timetable,Engineering,Submitted,2026-09-28T15:48:52
+CMP-2026-0062,01-123456-002,Complaint,Lab equipment fails during practicals,Lab equipment fails during practicals in block B during week 5.,Laboratories,Business,Under Review,2026-09-29T03:48:52
+CMP-2026-0063,01-123456-003,Complaint,Lights flicker in the study room,Lights flicker in the study room in block C during week 5.,Facilities,Student Affairs,In Progress,2026-09-29T15:48:52
+CMP-2026-0064,01-123456-004,Complaint,Wireless access keeps dropping,Wireless access keeps dropping in block D during week 5.,Internet,Administration,Resolved,2026-09-30T03:48:52
+CMP-2026-0065,01-123456-005,Complaint,Borrowing desk closes early,Borrowing desk closes early in block E during week 5.,Library,Computing,Rejected,2026-09-30T15:48:52
+CMP-2026-0066,01-123456-006,Suggestion,Shuttle timetable needs revision,Shuttle timetable needs revision in block A during week 5.,Transport,Engineering,Submitted,2026-10-01T03:48:52
+CMP-2026-0067,01-123456-007,Suggestion,Instructor feedback helped our group,Instructor feedback helped our group in block B during week 5.,Teaching,Business,Under Review,2026-10-01T15:48:52
+CMP-2026-0068,01-123456-008,Suggestion,Grading breakdown is missing,Grading breakdown is missing in block C during week 5.,Exams,Student Affairs,In Progress,2026-10-02T03:48:52
+CMP-2026-0069,01-123456-009,Suggestion,Enrollment confirmation arrived late,Enrollment confirmation arrived late in block D during week 5.,Registration,Administration,Resolved,2026-10-02T15:48:52
+CMP-2026-0070,01-123456-010,Suggestion,Schedule changes reach students late,Schedule changes reach students late in block E during week 5.,Timetable,Computing,Rejected,2026-10-03T03:48:52
+CMP-2026-0071,01-123456-001,General feedback,Computer screens flicker during class,Computer screens flicker during class in block A during week 6.,Laboratories,Engineering,Submitted,2026-10-03T15:48:52
+CMP-2026-0072,01-123456-002,General feedback,Drinking water dispenser needs repair,Drinking water dispenser needs repair in block B during week 6.,Facilities,Business,Under Review,2026-10-04T03:48:52
+CMP-2026-0073,01-123456-003,General feedback,Wifi disconnects during lectures,Wifi disconnects during lectures in block C during week 6.,Internet,Student Affairs,In Progress,2026-10-04T15:48:52
+CMP-2026-0074,01-123456-004,General feedback,Library books are overdue despite return,Library books are overdue despite return in block D during week 6.,Library,Administration,Resolved,2026-10-05T03:48:52
+CMP-2026-0075,01-123456-005,General feedback,Morning bus misses the last stop,Morning bus misses the last stop in block E during week 6.,Transport,Computing,Rejected,2026-10-05T15:48:52
+CMP-2026-0076,01-123456-006,Complaint,Lecture slides arrive after class,Lecture slides arrive after class in block A during week 6.,Teaching,Engineering,Submitted,2026-10-06T03:48:52
+CMP-2026-0077,01-123456-007,Complaint,Exam marks differ from the answer sheet,Exam marks differ from the answer sheet in block B during week 6.,Exams,Business,Under Review,2026-10-06T15:48:52
+CMP-2026-0078,01-123456-008,Complaint,Registration portal rejects my course,Registration portal rejects my course in block C during week 6.,Registration,Student Affairs,In Progress,2026-10-07T03:48:52
+CMP-2026-0079,01-123456-009,Complaint,Timetable clash between two lectures,Timetable clash between two lectures in block D during week 6.,Timetable,Administration,Resolved,2026-10-07T15:48:52
+CMP-2026-0080,01-123456-010,Complaint,Lab equipment fails during practicals,Lab equipment fails during practicals in block E during week 6.,Laboratories,Computing,Rejected,2026-10-08T03:48:52
+CMP-2026-0081,01-123456-001,Suggestion,Lights flicker in the study room,Lights flicker in the study room in block A during week 6.,Facilities,Engineering,Submitted,2026-10-08T15:48:52
+CMP-2026-0082,01-123456-002,Suggestion,Wireless access keeps dropping,Wireless access keeps dropping in block B during week 6.,Internet,Business,Under Review,2026-10-09T03:48:52
+CMP-2026-0083,01-123456-003,Suggestion,Borrowing desk closes early,Borrowing desk closes early in block C during week 6.,Library,Student Affairs,In Progress,2026-10-09T15:48:52
+CMP-2026-0084,01-123456-004,Suggestion,Shuttle timetable needs revision,Shuttle timetable needs revision in block D during week 6.,Transport,Administration,Resolved,2026-10-10T03:48:52
+CMP-2026-0085,01-123456-005,Suggestion,Instructor feedback helped our group,Instructor feedback helped our group in block E during week 7.,Teaching,Computing,Rejected,2026-10-10T15:48:52
+CMP-2026-0086,01-123456-006,General feedback,Grading breakdown is missing,Grading breakdown is missing in block A during week 7.,Exams,Engineering,Submitted,2026-10-11T03:48:52
+CMP-2026-0087,01-123456-007,General feedback,Enrollment confirmation arrived late,Enrollment confirmation arrived late in block B during week 7.,Registration,Business,Under Review,2026-10-11T15:48:52
+CMP-2026-0088,01-123456-008,General feedback,Schedule changes reach students late,Schedule changes reach students late in block C during week 7.,Timetable,Student Affairs,In Progress,2026-10-12T03:48:52
+CMP-2026-0089,01-123456-009,General feedback,Computer screens flicker during class,Computer screens flicker during class in block D during week 7.,Laboratories,Administration,Resolved,2026-10-12T15:48:52
+CMP-2026-0090,01-123456-010,General feedback,Drinking water dispenser needs repair,Drinking water dispenser needs repair in block E during week 7.,Facilities,Computing,Rejected,2026-10-13T03:48:52
+CMP-2026-0091,01-123456-001,Complaint,Wifi disconnects during lectures,Wifi disconnects during lectures in block A during week 7.,Internet,Engineering,Submitted,2026-10-13T15:48:52
+CMP-2026-0092,01-123456-002,Complaint,Library books are overdue despite return,Library books are overdue despite return in block B during week 7.,Library,Business,Under Review,2026-10-14T03:48:52
+CMP-2026-0093,01-123456-003,Complaint,Morning bus misses the last stop,Morning bus misses the last stop in block C during week 7.,Transport,Student Affairs,In Progress,2026-10-14T15:48:52
+CMP-2026-0094,01-123456-004,Complaint,Lecture slides arrive after class,Lecture slides arrive after class in block D during week 7.,Teaching,Administration,Resolved,2026-10-15T03:48:52
+CMP-2026-0095,01-123456-005,Complaint,Exam marks differ from the answer sheet,Exam marks differ from the answer sheet in block E during week 7.,Exams,Computing,Rejected,2026-10-15T15:48:52
+CMP-2026-0096,01-123456-006,Suggestion,Registration portal rejects my course,Registration portal rejects my course in block A during week 7.,Registration,Engineering,Submitted,2026-10-16T03:48:52
+CMP-2026-0097,01-123456-007,Suggestion,Timetable clash between two lectures,Timetable clash between two lectures in block B during week 7.,Timetable,Business,Under Review,2026-10-16T15:48:52
+CMP-2026-0098,01-123456-008,Suggestion,Lab equipment fails during practicals,Lab equipment fails during practicals in block C during week 7.,Laboratories,Student Affairs,In Progress,2026-10-17T03:48:52
+CMP-2026-0099,01-123456-009,Suggestion,Lights flicker in the study room,Lights flicker in the study room in block D during week 8.,Facilities,Administration,Resolved,2026-10-17T15:48:52
+CMP-2026-0100,01-123456-010,Suggestion,Wireless access keeps dropping,Wireless access keeps dropping in block E during week 8.,Internet,Computing,Rejected,2026-10-18T03:48:52
+CMP-2026-0101,01-123456-001,General feedback,Borrowing desk closes early,Borrowing desk closes early in block A during week 8.,Library,Engineering,Submitted,2026-10-18T15:48:52
+CMP-2026-0102,01-123456-002,General feedback,Shuttle timetable needs revision,Shuttle timetable needs revision in block B during week 8.,Transport,Business,Under Review,2026-10-19T03:48:52
+CMP-2026-0103,01-123456-003,General feedback,Instructor feedback helped our group,Instructor feedback helped our group in block C during week 8.,Teaching,Student Affairs,In Progress,2026-10-19T15:48:52
+CMP-2026-0104,01-123456-004,General feedback,Grading breakdown is missing,Grading breakdown is missing in block D during week 8.,Exams,Administration,Resolved,2026-10-20T03:48:52
+CMP-2026-0105,01-123456-005,General feedback,Enrollment confirmation arrived late,Enrollment confirmation arrived late in block E during week 8.,Registration,Computing,Rejected,2026-10-20T15:48:52
+CMP-2026-0106,01-123456-006,Complaint,Schedule changes reach students late,Schedule changes reach students late in block A during week 8.,Timetable,Engineering,Submitted,2026-10-21T03:48:52
+CMP-2026-0107,01-123456-007,Complaint,Computer screens flicker during class,Computer screens flicker during class in block B during week 8.,Laboratories,Business,Under Review,2026-10-21T15:48:52
+CMP-2026-0108,01-123456-008,Complaint,Drinking water dispenser needs repair,Drinking water dispenser needs repair in block C during week 8.,Facilities,Student Affairs,In Progress,2026-10-22T03:48:52
+CMP-2026-0109,01-123456-009,Complaint,Wifi disconnects during lectures,Wifi disconnects during lectures in block D during week 8.,Internet,Administration,Resolved,2026-10-22T15:48:52
+CMP-2026-0110,01-123456-010,Complaint,Library books are overdue despite return,Library books are overdue despite return in block E during week 8.,Library,Computing,Rejected,2026-10-23T03:48:52
+CMP-2026-0111,01-123456-001,Suggestion,Morning bus misses the last stop,Morning bus misses the last stop in block A during week 8.,Transport,Engineering,Submitted,2026-10-23T15:48:52
+CMP-2026-0112,01-123456-002,Suggestion,Lecture slides arrive after class,Lecture slides arrive after class in block B during week 8.,Teaching,Business,Under Review,2026-10-24T03:48:52
+CMP-2026-0113,01-123456-003,Suggestion,Exam marks differ from the answer sheet,Exam marks differ from the answer sheet in block C during week 9.,Exams,Student Affairs,In Progress,2026-10-24T15:48:52
+CMP-2026-0114,01-123456-004,Suggestion,Registration portal rejects my course,Registration portal rejects my course in block D during week 9.,Registration,Administration,Resolved,2026-10-25T03:48:52
+CMP-2026-0115,01-123456-005,Suggestion,Timetable clash between two lectures,Timetable clash between two lectures in block E during week 9.,Timetable,Computing,Rejected,2026-10-25T15:48:52
+CMP-2026-0116,01-123456-006,General feedback,Lab equipment fails during practicals,Lab equipment fails during practicals in block A during week 9.,Laboratories,Engineering,Submitted,2026-10-26T03:48:52
+CMP-2026-0117,01-123456-007,General feedback,Lights flicker in the study room,Lights flicker in the study room in block B during week 9.,Facilities,Business,Under Review,2026-10-26T15:48:52
+CMP-2026-0118,01-123456-008,General feedback,Wireless access keeps dropping,Wireless access keeps dropping in block C during week 9.,Internet,Student Affairs,In Progress,2026-10-27T03:48:52
+CMP-2026-0119,01-123456-009,General feedback,Borrowing desk closes early,Borrowing desk closes early in block D during week 9.,Library,Administration,Resolved,2026-10-27T15:48:52
+CMP-2026-0120,01-123456-010,General feedback,Shuttle timetable needs revision,Shuttle timetable needs revision in block E during week 9.,Transport,Computing,Rejected,2026-10-28T03:48:52
+CMP-2026-0121,01-123456-001,Complaint,Instructor feedback helped our group,Instructor feedback helped our group in block A during week 9.,Teaching,Engineering,Submitted,2026-10-28T15:48:52
+CMP-2026-0122,01-123456-002,Complaint,Grading breakdown is missing,Grading breakdown is missing in block B during week 9.,Exams,Business,Under Review,2026-10-29T03:48:52
+CMP-2026-0123,01-123456-003,Complaint,Enrollment confirmation arrived late,Enrollment confirmation arrived late in block C during week 9.,Registration,Student Affairs,In Progress,2026-10-29T15:48:52
+CMP-2026-0124,01-123456-004,Complaint,Schedule changes reach students late,Schedule changes reach students late in block D during week 9.,Timetable,Administration,Resolved,2026-10-30T03:48:52
+CMP-2026-0125,01-123456-005,Complaint,Computer screens flicker during class,Computer screens flicker during class in block E during week 9.,Laboratories,Computing,Rejected,2026-10-30T15:48:52
+CMP-2026-0126,01-123456-006,Suggestion,Drinking water dispenser needs repair,Drinking water dispenser needs repair in block A during week 9.,Facilities,Engineering,Submitted,2026-10-31T03:48:52
+CMP-2026-0127,01-123456-007,Suggestion,Wifi disconnects during lectures,Wifi disconnects during lectures in block B during week 10.,Internet,Business,Under Review,2026-10-31T15:48:52
+CMP-2026-0128,01-123456-008,Suggestion,Library books are overdue despite return,Library books are overdue despite return in block C during week 10.,Library,Student Affairs,In Progress,2026-11-01T03:48:52
+CMP-2026-0129,01-123456-009,Suggestion,Morning bus misses the last stop,Morning bus misses the last stop in block D during week 10.,Transport,Administration,Resolved,2026-11-01T15:48:52
+CMP-2026-0130,01-123456-010,Suggestion,Lecture slides arrive after class,Lecture slides arrive after class in block E during week 10.,Teaching,Computing,Rejected,2026-11-02T03:48:52
+CMP-2026-0131,01-123456-001,General feedback,Exam marks differ from the answer sheet,Exam marks differ from the answer sheet in block A during week 10.,Exams,Engineering,Submitted,2026-11-02T15:48:52
+CMP-2026-0132,01-123456-002,General feedback,Registration portal rejects my course,Registration portal rejects my course in block B during week 10.,Registration,Business,Under Review,2026-11-03T03:48:52
+CMP-2026-0133,01-123456-003,General feedback,Timetable clash between two lectures,Timetable clash between two lectures in block C during week 10.,Timetable,Student Affairs,In Progress,2026-11-03T15:48:52
+CMP-2026-0134,01-123456-004,General feedback,Lab equipment fails during practicals,Lab equipment fails during practicals in block D during week 10.,Laboratories,Administration,Resolved,2026-11-04T03:48:52
+CMP-2026-0135,01-123456-005,General feedback,Lights flicker in the study room,Lights flicker in the study room in block E during week 10.,Facilities,Computing,Rejected,2026-11-04T15:48:52
+CMP-2026-0136,01-123456-006,Complaint,Wireless access keeps dropping,Wireless access keeps dropping in block A during week 10.,Internet,Engineering,Submitted,2026-11-05T03:48:52
+CMP-2026-0137,01-123456-007,Complaint,Borrowing desk closes early,Borrowing desk closes early in block B during week 10.,Library,Business,Under Review,2026-11-05T15:48:52
+CMP-2026-0138,01-123456-008,Complaint,Shuttle timetable needs revision,Shuttle timetable needs revision in block C during week 10.,Transport,Student Affairs,In Progress,2026-11-06T03:48:52
+CMP-2026-0139,01-123456-009,Complaint,Instructor feedback helped our group,Instructor feedback helped our group in block D during week 10.,Teaching,Administration,Resolved,2026-11-06T15:48:52
+CMP-2026-0140,01-123456-010,Complaint,Grading breakdown is missing,Grading breakdown is missing in block E during week 10.,Exams,Computing,Rejected,2026-11-07T03:48:52
+CMP-2026-0141,01-123456-001,Suggestion,Enrollment confirmation arrived late,Enrollment confirmation arrived late in block A during week 11.,Registration,Engineering,Submitted,2026-11-07T15:48:52
+CMP-2026-0142,01-123456-002,Suggestion,Schedule changes reach students late,Schedule changes reach students late in block B during week 11.,Timetable,Business,Under Review,2026-11-08T03:48:52
+CMP-2026-0143,01-123456-003,Suggestion,Computer screens flicker during class,Computer screens flicker during class in block C during week 11.,Laboratories,Student Affairs,In Progress,2026-11-08T15:48:52
+CMP-2026-0144,01-123456-004,Suggestion,Drinking water dispenser needs repair,Drinking water dispenser needs repair in block D during week 11.,Facilities,Administration,Resolved,2026-11-09T03:48:52
+CMP-2026-0145,01-123456-005,Suggestion,Wifi disconnects during lectures,Wifi disconnects during lectures in block E during week 11.,Internet,Computing,Rejected,2026-11-09T15:48:52
+CMP-2026-0146,01-123456-006,General feedback,Library books are overdue despite return,Library books are overdue despite return in block A during week 11.,Library,Engineering,Submitted,2026-11-10T03:48:52
+CMP-2026-0147,01-123456-007,General feedback,Morning bus misses the last stop,Morning bus misses the last stop in block B during week 11.,Transport,Business,Under Review,2026-11-10T15:48:52
+CMP-2026-0148,01-123456-008,General feedback,Lecture slides arrive after class,Lecture slides arrive after class in block C during week 11.,Teaching,Student Affairs,In Progress,2026-11-11T03:48:52
+CMP-2026-0149,01-123456-009,General feedback,Exam marks differ from the answer sheet,Exam marks differ from the answer sheet in block D during week 11.,Exams,Administration,Resolved,2026-11-11T15:48:52
+CMP-2026-0150,01-123456-010,General feedback,Registration portal rejects my course,Registration portal rejects my course in block E during week 11.,Registration,Computing,Rejected,2026-11-12T03:48:52
+CMP-2026-0151,01-123456-001,Complaint,Timetable clash between two lectures,Timetable clash between two lectures in block A during week 11.,Timetable,Engineering,Submitted,2026-11-12T15:48:52
+CMP-2026-0152,01-123456-002,Complaint,Lab equipment fails during practicals,Lab equipment fails during practicals in block B during week 11.,Laboratories,Business,Under Review,2026-11-13T03:48:52
+CMP-2026-0153,01-123456-003,Complaint,Lights flicker in the study room,Lights flicker in the study room in block C during week 11.,Facilities,Student Affairs,In Progress,2026-11-13T15:48:52
+CMP-2026-0154,01-123456-004,Complaint,Wireless access keeps dropping,Wireless access keeps dropping in block D during week 11.,Internet,Administration,Resolved,2026-11-14T03:48:52
+CMP-2026-0155,01-123456-005,Complaint,Borrowing desk closes early,Borrowing desk closes early in block E during week 12.,Library,Computing,Rejected,2026-11-14T15:48:52
+CMP-2026-0156,01-123456-006,Suggestion,Shuttle timetable needs revision,Shuttle timetable needs revision in block A during week 12.,Transport,Engineering,Submitted,2026-11-15T03:48:52
+CMP-2026-0157,01-123456-007,Suggestion,Instructor feedback helped our group,Instructor feedback helped our group in block B during week 12.,Teaching,Business,Under Review,2026-11-15T15:48:52
+CMP-2026-0158,01-123456-008,Suggestion,Grading breakdown is missing,Grading breakdown is missing in block C during week 12.,Exams,Student Affairs,In Progress,2026-11-16T03:48:52
+CMP-2026-0159,01-123456-009,Suggestion,Enrollment confirmation arrived late,Enrollment confirmation arrived late in block D during week 12.,Registration,Administration,Resolved,2026-11-16T15:48:52
+CMP-2026-0160,01-123456-010,Suggestion,Schedule changes reach students late,Schedule changes reach students late in block E during week 12.,Timetable,Computing,Rejected,2026-11-17T03:48:52
+CMP-2026-0161,01-123456-001,General feedback,Computer screens flicker during class,Computer screens flicker during class in block A during week 12.,Laboratories,Engineering,Submitted,2026-11-17T15:48:52
+CMP-2026-0162,01-123456-002,General feedback,Drinking water dispenser needs repair,Drinking water dispenser needs repair in block B during week 12.,Facilities,Business,Under Review,2026-11-18T03:48:52
+CMP-2026-0163,01-123456-003,General feedback,Wifi disconnects during lectures,Wifi disconnects during lectures in block C during week 12.,Internet,Student Affairs,In Progress,2026-11-18T15:48:52
+CMP-2026-0164,01-123456-004,General feedback,Library books are overdue despite return,Library books are overdue despite return in block D during week 12.,Library,Administration,Resolved,2026-11-19T03:48:52
+CMP-2026-0165,01-123456-005,General feedback,Morning bus misses the last stop,Morning bus misses the last stop in block E during week 12.,Transport,Computing,Rejected,2026-11-19T15:48:52
+CMP-2026-0166,01-123456-006,Complaint,Lecture slides arrive after class,Lecture slides arrive after class in block A during week 12.,Teaching,Engineering,Submitted,2026-11-20T03:48:52
+CMP-2026-0167,01-123456-007,Complaint,Exam marks differ from the answer sheet,Exam marks differ from the answer sheet in block B during week 12.,Exams,Business,Under Review,2026-11-20T15:48:52
+CMP-2026-0168,01-123456-008,Complaint,Registration portal rejects my course,Registration portal rejects my course in block C during week 12.,Registration,Student Affairs,In Progress,2026-11-21T03:48:52
+CMP-2026-0169,01-123456-009,Complaint,Timetable clash between two lectures,Timetable clash between two lectures in block D during week 13.,Timetable,Administration,Resolved,2026-11-21T15:48:52
+CMP-2026-0170,01-123456-010,Complaint,Lab equipment fails during practicals,Lab equipment fails during practicals in block E during week 13.,Laboratories,Computing,Rejected,2026-11-22T03:48:52
+CMP-2026-0171,01-123456-001,Suggestion,Lights flicker in the study room,Lights flicker in the study room in block A during week 13.,Facilities,Engineering,Submitted,2026-11-22T15:48:52
+CMP-2026-0172,01-123456-002,Suggestion,Wireless access keeps dropping,Wireless access keeps dropping in block B during week 13.,Internet,Business,Under Review,2026-11-23T03:48:52
+CMP-2026-0173,01-123456-003,Suggestion,Borrowing desk closes early,Borrowing desk closes early in block C during week 13.,Library,Student Affairs,In Progress,2026-11-23T15:48:52
+CMP-2026-0174,01-123456-004,Suggestion,Shuttle timetable needs revision,Shuttle timetable needs revision in block D during week 13.,Transport,Administration,Resolved,2026-11-24T03:48:52
+CMP-2026-0175,01-123456-005,Suggestion,Instructor feedback helped our group,Instructor feedback helped our group in block E during week 13.,Teaching,Computing,Rejected,2026-11-24T15:48:52
+CMP-2026-0176,01-123456-006,General feedback,Grading breakdown is missing,Grading breakdown is missing in block A during week 13.,Exams,Engineering,Submitted,2026-11-25T03:48:52
+CMP-2026-0177,01-123456-007,General feedback,Enrollment confirmation arrived late,Enrollment confirmation arrived late in block B during week 13.,Registration,Business,Under Review,2026-11-25T15:48:52
+CMP-2026-0178,01-123456-008,General feedback,Schedule changes reach students late,Schedule changes reach students late in block C during week 13.,Timetable,Student Affairs,In Progress,2026-11-26T03:48:52
+CMP-2026-0179,01-123456-009,General feedback,Computer screens flicker during class,Computer screens flicker during class in block D during week 13.,Laboratories,Administration,Resolved,2026-11-26T15:48:52
+CMP-2026-0180,01-123456-010,General feedback,Drinking water dispenser needs repair,Drinking water dispenser needs repair in block E during week 13.,Facilities,Computing,Rejected,2026-11-27T03:48:52
+CMP-2026-0181,01-123456-001,Complaint,Wifi disconnects during lectures,Wifi disconnects during lectures in block A during week 13.,Internet,Engineering,Submitted,2026-11-27T15:48:52
+CMP-2026-0182,01-123456-002,Complaint,Library books are overdue despite return,Library books are overdue despite return in block B during week 13.,Library,Business,Under Review,2026-11-28T03:48:52
+CMP-2026-0183,01-123456-003,Complaint,Morning bus misses the last stop,Morning bus misses the last stop in block C during week 14.,Transport,Student Affairs,In Progress,2026-11-28T15:48:52
+CMP-2026-0184,01-123456-004,Complaint,Lecture slides arrive after class,Lecture slides arrive after class in block D during week 14.,Teaching,Administration,Resolved,2026-11-29T03:48:52
+CMP-2026-0185,01-123456-005,Complaint,Exam marks differ from the answer sheet,Exam marks differ from the answer sheet in block E during week 14.,Exams,Computing,Rejected,2026-11-29T15:48:52
+CMP-2026-0186,01-123456-006,Suggestion,Registration portal rejects my course,Registration portal rejects my course in block A during week 14.,Registration,Engineering,Submitted,2026-11-30T03:48:52
+CMP-2026-0187,01-123456-007,Suggestion,Timetable clash between two lectures,Timetable clash between two lectures in block B during week 14.,Timetable,Business,Under Review,2026-11-30T15:48:52
+CMP-2026-0188,01-123456-008,Suggestion,Lab equipment fails during practicals,Lab equipment fails during practicals in block C during week 14.,Laboratories,Student Affairs,In Progress,2026-12-01T03:48:52
+CMP-2026-0189,01-123456-009,Suggestion,Lights flicker in the study room,Lights flicker in the study room in block D during week 14.,Facilities,Administration,Resolved,2026-12-01T15:48:52
+CMP-2026-0190,01-123456-010,Suggestion,Wireless access keeps dropping,Wireless access keeps dropping in block E during week 14.,Internet,Computing,Rejected,2026-12-02T03:48:52
+CMP-2026-0191,01-123456-001,General feedback,Borrowing desk closes early,Borrowing desk closes early in block A during week 14.,Library,Engineering,Submitted,2026-12-02T15:48:52
+CMP-2026-0192,01-123456-002,General feedback,Shuttle timetable needs revision,Shuttle timetable needs revision in block B during week 14.,Transport,Business,Under Review,2026-12-03T03:48:52
+CMP-2026-0193,01-123456-003,General feedback,Instructor feedback helped our group,Instructor feedback helped our group in block C during week 14.,Teaching,Student Affairs,In Progress,2026-12-03T15:48:52
+CMP-2026-0194,01-123456-004,General feedback,Grading breakdown is missing,Grading breakdown is missing in block D during week 14.,Exams,Administration,Resolved,2026-12-04T03:48:52
+CMP-2026-0195,01-123456-005,General feedback,Enrollment confirmation arrived late,Enrollment confirmation arrived late in block E during week 14.,Registration,Computing,Rejected,2026-12-04T15:48:52
+CMP-2026-0196,01-123456-006,Complaint,Schedule changes reach students late,Schedule changes reach students late in block A during week 14.,Timetable,Engineering,Submitted,2026-12-05T03:48:52
+CMP-2026-0197,01-123456-007,Complaint,Computer screens flicker during class,Computer screens flicker during class in block B during week 15.,Laboratories,Business,Under Review,2026-12-05T15:48:52
+CMP-2026-0198,01-123456-008,Complaint,Drinking water dispenser needs repair,Drinking water dispenser needs repair in block C during week 15.,Facilities,Student Affairs,In Progress,2026-12-06T03:48:52
+CMP-2026-0199,01-123456-009,Complaint,Wifi disconnects during lectures,Wifi disconnects during lectures in block D during week 15.,Internet,Administration,Resolved,2026-12-06T15:48:52
+CMP-2026-0200,01-123456-010,Complaint,Library books are overdue despite return,Library books are overdue despite return in block E during week 15.,Library,Computing,Rejected,2026-12-07T03:48:52
